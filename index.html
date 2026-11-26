@@ -20,9 +20,6 @@
         link_text: (whatsappLink.textContent || '').trim().slice(0, 100),
         transport_type: 'beacon'
       });
-      gtag('event', 'conversion', {
-        send_to: 'AW-18530214093/zAUOCKnduaUdEM3B8oNF'
-      });
     }
   });
 </script>
@@ -181,4 +178,13 @@ if (new URLSearchParams(window.location.search).get('depoimento') === 'enviado')
   }
 }
 </script>
-</section><section class="section" id="contato"><div class="eyebrow">Entre em contato</div><h2>Reserve um momento para você</h2><p>Entre em contato pelo WhatsApp para consultar os valores das sessões e combinar seu horário.</p><a class="btn" href="https://wa.me/5531975691020?text=Ol%C3%A1%2C%20Lucas%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20consultar%20valores%20e%20disponibilidade." rel="noopener" target="_blank">Conversar pelo WhatsApp ↗</a></section></main><footer class="footer">✧   LUCAS FERRAZ · MASSOTERAPEUTA<br/>BELO HORIZONTE — MINAS GERAIS<br/><a href="https://www.instagram.com/eulucass_ferraz/">@eulucass_ferraz</a><br/>Atendimento com agendamento pelo WhatsApp</footer></body></html>
+</section><section class="section" id="contato"><div class="eyebrow">Entre em contato</div><h2>Reserve um momento para você</h2><p>Entre em contato pelo WhatsApp para consultar os valores das sessões e combinar seu horário.</p><a class="btn" href="https://wa.me/5531975691020?text=Ol%C3%A1%2C%20Lucas%21%20Conheci%20seu%20trabalho%20pelo%20site%20e%20gostaria%20de%20consultar%20valores%20e%20disponibilidade." rel="noopener" target="_blank">Conversar pelo WhatsApp ↗</a></section></main><footer class="footer">✧   LUCAS FERRAZ · MASSOTERAPEUTA<br/>BELO HORIZONTE — MINAS GERAIS<br/><a href="https://www.instagram.com/eulucass_ferraz/">@eulucass_ferraz</a><br/>Atendimento com agendamento pelo WhatsApp</footer>
+<script>
+  document.addEventListener('click', function (event) {
+    const link = event.target.closest?.('a[href*="wa.me"], a[href*="api.whatsapp.com"], a[href*="whatsapp.com"]');
+    if (link && typeof gtag === 'function') {
+      gtag('event', 'conversion', {'send_to': 'AW-18530214093/sb8WCPLO_b8dEM3B8oNF'});
+    }
+  });
+</script>
+</body></html>
